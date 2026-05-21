@@ -1,5 +1,7 @@
 # Pokédex MKP — Projeto M2
 
+> **Branch:** `feature/m2` — implementação completa dos requisitos do M2
+
 Aplicativo Pokédex multiplataforma (Android e iOS) desenvolvido com **Kotlin Multiplatform** e **Compose Multiplatform**.
 
 ---
